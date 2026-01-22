@@ -1,0 +1,9 @@
+tensorflow
+keras
+torch
+torchvision
+numpy
+pillow
+scipy
+streamlit
+matplotlib

@@ -1,0 +1,26 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Keras / TensorFlow models (optional, if you want to exclude)
+*.h5
+*.hdf5
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyCharm / VSCode
+.vscode/
+.idea/
